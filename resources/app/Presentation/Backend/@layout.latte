@@ -16,19 +16,21 @@
 
 <body>
 
-{* main content *}
 <main role="main" class="mt-3 container">
 
-	{* flash messages *}
 	{snippet message}
-		{include '../Accessory/Widget/@flash-message.latte', flashes: $flashes}
+		<div
+			n:foreach="$flashes as $flash"
+			class="{['alert', 'alert-' . $flash->type]}"
+			role="{in_array($flash->type, ['danger', 'warning'], true) ? 'alert' : 'status'}"
+		>
+			{$flash->message instanceof Nette\HtmlStringable ? $flash->message : ($flash->message|translate)}
+		</div>
 	{/snippet}
 
-	{* page content *}
 	{include content}
 </main>
 
-{* footer info *}
 <footer class="text-center mt-3 text-muted small">
 	Vite + Nette - ready to code!
 </footer>

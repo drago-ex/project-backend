@@ -5,8 +5,8 @@
 	"license": "MIT",
 	"require": {
 		"php": ">=8.3 <9",
-		"drago-ex/translator": "^4.0.1",
-		"drago-ex/application": "^5.0",
+		"drago-ex/translator": "^5.0",
+		"drago-ex/application": "^6.0",
 		"drago-ex/project-front": "^3.0",
 		"drago-ex/permission": "^2.0"
 	},

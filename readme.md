@@ -27,8 +27,9 @@ where you adapt them. It adds the entry point `assets/admin.js` + `admin.scss`, 
 The route `[<lang>/]admin/<presenter>/<action>` is added by `Backend/8.conf.neon`; the dashboard is
 `:Backend:Admin:default`. Presenters of the module extend `App\Presentation\Backend\BackendPresenter`.
 
-For the administration layout with a sidebar menu, sign-in and the user menu, add
-[Backend UI](https://github.com/drago-ex/project-backend-ui).
+For the full administration (a sidebar menu, a navbar with the search, notifications and the user menu, a
+dashboard and toasts), add [Drago UI](https://github.com/drago-ex/drago-ui); the sign-in comes with
+[Project Auth](https://github.com/drago-ex/project-auth).
 
 ## Permissions
 
